@@ -1,0 +1,7 @@
+#Нужно только для блокнотов в notebooks/
+#Для воспроизведения submission.csv НЕ нужно хватает requirements.txt.
+-r requirements.txt
+matplotlib==3.11.2
+ipykernel==7.4.0
+jupyterlab==4.6.6
+notebook==7.6.5
