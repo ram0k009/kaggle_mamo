@@ -70,7 +70,7 @@ python evaluate_sku.py --train data/train.csv --submission submissions/validatio
 
 ## Блокноты
 
-Порядок: `01_eda` → `02_baselines` → `03_model`. Для запуска:
+Порядок: `01_eda` -> `02_baselines` -> `03_model`. Для запуска:
 
 ```bash
 pip install -r requirements-notebooks.txt
